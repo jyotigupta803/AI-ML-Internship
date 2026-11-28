@@ -1,0 +1,4 @@
+Name: Jyoti
+Course: B.Sc. Computer Science
+Subject: Python
+Internship: AI/ML
